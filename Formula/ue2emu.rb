@@ -3,8 +3,8 @@
 class Ue2emu < Formula
   desc "Emulator for Ultimate 64 Elite II and C64 Ultimate firmware"
   homepage "https://github.com/Jondalar/UE2-C64U-Emulator"
-  url "https://github.com/Jondalar/UE2-C64U-Emulator/archive/refs/tags/v0.7.4.tar.gz"
-  sha256 "510c8b0fd529bad81c8073db7e072344ca003d1018e472680746d997a233d006"
+  url "https://github.com/Jondalar/UE2-C64U-Emulator/archive/refs/tags/v0.7.5.tar.gz"
+  sha256 "9a3641b7a45f72667470337705e2ca5f41a560dcb06fe381f7888200d5620dbd"
   license "GPL-3.0-or-later"
   head "https://github.com/Jondalar/UE2-C64U-Emulator.git", branch: "main"
 
